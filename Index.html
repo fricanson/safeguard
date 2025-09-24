@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safe Guard - Protect What Matters Most</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">SafeGuard</a>
+            
+            <!-- Desktop Navigation -->
+            <nav class="nav-links">
+                <a href="#">Features</a>
+                <a href="#">Solutions</a>
+                <a href="#">Pricing</a>
+                <div class="dropdown">
+                    <button class="dropdown-btn">Resources
+                        <svg width="12" height="12" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M7.646 11.354a.5.5 0 0 1 .708 0l6-6a.5.5 0 0 1-.708-.708L8 10.293 2.354 4.646a.5.5 0 0 1-.708.708l6 6z"/>
+                        </svg>
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#">Blog & Articles</a>
+                        <a href="#">Support Center</a>
+                        <a href="#">Documentation</a>
+                        <a href="#">API Reference</a>
+                        <a href="#">Video Tutorials</a>
+                        <a href="#">FAQ</a>
+                    </div>
+                </div>
+            </nav>
+            
+            <!-- Desktop Buttons -->
+            <div class="buttons">
+                <button class="btn btn-login">Login</button>
+                <button class="btn btn-demo">Demo</button>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-nav">
+                <a href="#">Features</a>
+                <a href="#">Solutions</a>
+                <a href="#">Pricing</a>
+                <div class="mobile-dropdown">
+                    <button class="mobile-dropdown-btn" id="mobileDropdownBtn">
+                        Resources
+                        <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M7.646 4.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1-.708.708L8 5.707l-5.646 5.647a.5.5 0 0 1-.708-.708l6-6z"/>
+                        </svg>
+                    </button>
+                    <div class="mobile-dropdown-content" id="mobileDropdownContent">
+                        <a href="#">Blog & Articles</a>
+                        <a href="#">Support Center</a>
+                        <a href="#">Documentation</a>
+                        <a href="#">API Reference</a>
+                        <a href="#">Video Tutorials</a>
+                        <a href="#">FAQ</a>
+                    </div>
+                </div>
+            </div>
+            <div class="mobile-buttons">
+                <button class="btn btn-login">Login</button>
+                <button class="btn btn-demo">Demo</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+         <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Protect What Matters Most with Safe Guard</h1>
+                <p class="hero-subtitle">
+                    Our AI-powered platform helps you track and recover missing children and lost items quickly and efficiently. 
+                    We provide real-time alerts and emergency response solutions for parents, schools, businesses, and law enforcement.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">Learn More</button>
+                    <button class="btn btn-secondary">Get Started</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="img/IMG_1.1.png" width="800" height="500" alt="Safe Guard Technology">
+            </div>
+        </div>
+    </section>
+
+    <!-- Advanced Tracking Section -->
+    <section class="advanced-tracking">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Advanced Tracking and Recovery Solutions</h2>
+                <p class="section-subtitle">
+                    Safe Guard uses cutting-edge AI technology to provide comprehensive tracking and recovery services across multiple platforms and devices.
+                </p>
+                <div class="section-buttons">
+                    <button class="btn btn-outline">Explore Features</button>
+                    <button class="btn btn-outline">Watch Demo →</button>
+                </div>
+                <div class="section-tabs">
+                    <div class="tab active">Alerts</div>
+                    <div class="tab">Notifications</div>
+                    <div class="tab">Response</div>
+                </div>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-content">
+                    <h3 class="feature-title">Real-Time Tracking System</h3>
+                    <p class="feature-description">
+                        Our advanced tracking system provides instant location updates and precise tracking for maximum safety and quick recovery.
+                    </p>
+                    <div class="feature-actions">
+                        <button class="feature-btn feature-btn-primary">Learn More</button>
+                        <button class="feature-btn feature-btn-secondary">Watch Demo →</button>
+                    </div>
+                </div>
+                <div class="feature-image">
+                    <img src="img/IMG_1.2.PNG" alt="Real-Time Tracking System">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comprehensive Safety Features Section -->
+    <section class="safety-features">
+        <div class="container">
+            <div class="safety-header">
+                <h2 class="safety-title">Comprehensive Safety Features</h2>
+                <p class="safety-subtitle">
+                    Powerful tools designed to provide instant support and quick recovery
+                </p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 6L6 18M6 6l12 12"></path>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Instant Notification System</h3>
+                    <p class="feature-description">
+                        Receive immediate alerts about potential safety concerns or location changes
+                    </p>
+                    <div class="feature-actions">
+                        <button class="feature-btn feature-btn-primary">Learn More</button>
+                        <button class="feature-btn feature-btn-secondary">Get Started →</button>
+                    </div>
+                </div>
+                
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Bulk SMS Notifications</h3>
+                    <p class="feature-description">
+                        Rapid communication across multiple channels
+                    </p>
+                    <div class="feature-actions">
+                        <button class="feature-btn feature-btn-primary">Learn More</button>
+                        <button class="feature-btn feature-btn-secondary">Watch Demo →</button>
+                    </div>
+                </div>
+                
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">IoT Emergency Response</h3>
+                    <p class="feature-description">
+                        Advanced technological integration for immediate action
+                    </p>
+                    <div class="feature-actions">
+                        <button class="feature-btn feature-btn-primary">Learn More</button>
+                        <button class="feature-btn feature-btn-secondary">Watch Demo →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="solutions">
+        <div class="container">
+            <div class="solutions-header">
+                <h2 class="solutions-title">Solutions</h2>
+                <p class="solutions-subtitle">
+                    Tailored safety solutions for different needs and environments
+                </p>
+            </div>
+            
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <div class="solution-image">
+                        <img src="img/IMG_2.PNG" alt="Child Safety Solutions">
+                    </div>
+                    <div class="solution-content">
+                        <div class="solution-category">CHILD SAFETY</div>
+                        <h3 class="solution-title">Comprehensive Child Safety Solutions</h3>
+                        <p class="solution-description">
+                            End-to-end protection for children in various environments with our advanced monitoring and alert systems.
+                        </p>
+                        <div class="solution-actions">
+                            <button class="solution-btn solution-btn-primary">Learn More</button>
+                            <button class="solution-btn solution-btn-secondary">Watch Demo →</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="solution-card">
+                    <div class="solution-image">
+                        <img src="img/IMG_3.PNG" alt="Campus Safety Management">
+                    </div>
+                    <div class="solution-content">
+                        <div class="solution-category">CAMPUS SAFETY</div>
+                        <h3 class="solution-title">Advanced Campus Safety Management</h3>
+                        <p class="solution-description">
+                            Holistic security approach for educational institutions with integrated tracking and emergency response.
+                        </p>
+                        <div class="solution-actions">
+                            <button class="solution-btn solution-btn-primary">Learn More</button>
+                            <button class="solution-btn solution-btn-secondary">Watch Demo →</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="solution-card">
+                    <div class="solution-image">
+                        <img src="img/IMG_4.PNG" alt="Asset and Personnel Monitoring">
+                    </div>
+                    <div class="solution-content">
+                        <div class="solution-category">MONITORING</div>
+                        <h3 class="solution-title">Asset and Personnel Monitoring</h3>
+                        <p class="solution-description">
+                            Track valuable assets and personnel in real-time with our advanced monitoring solutions.
+                        </p>
+                        <div class="solution-actions">
+                            <button class="solution-btn solution-btn-primary">Learn More</button>
+                            <button class="solution-btn solution-btn-secondary">Watch Demo →</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="solution-card">
+                    <div class="solution-image">
+                        <img src="img/img_5.PNG" alt="Enhanced Investigation Tools">
+                    </div>
+                    <div class="solution-content">
+                        <div class="solution-category">INVESTIGATION</div>
+                        <h3 class="solution-title">Enhanced Investigation Tools</h3>
+                        <p class="solution-description">
+                            Powerful analytics for efficient investigations with our advanced data analysis tools.
+                        </p>
+                        <div class="solution-actions">
+                            <button class="solution-btn solution-btn-primary">Learn More</button>
+                            <button class="solution-btn solution-btn-secondary">Watch Demo →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="testimonials-header">
+                <h2 class="testimonials-title">What Our Customers Say</h2>
+                <p class="testimonials-subtitle">
+                    Real stories from families who have benefited from Safe Guard's life-saving technology
+                </p>
+            </div>
+            
+            <div class="testimonial-card">
+                <div class="testimonial-image">
+                    <img src="https://images.unsplash.com/photo-1581092914655-1e951d27cb4d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Customer Video">
+                </div>
+                <div class="testimonial-content">
+                    <div class="testimonial-rating">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <div class="testimonial-quote">
+                        "Safe Guard's platform helped us recover our missing child within hours. Their technology is truly life-changing."
+                    </div>
+                    <div class="testimonial-author">
+                        Emily Johnson
+                    </div>
+                    <div class="testimonial-company">
+                        Parent, Child Safety Advocate
+                    </div>
+                    <div class="testimonial-logo">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="80" height="20" viewBox="0 0 80 20" fill="currentColor">
+                            <rect x="0" y="0" width="80" height="20" rx="4" />
+                            <text x="10" y="15" font-size="12" font-weight="700" fill="#fff">Wellflow</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-navigation">
+                <div class="testimonial-dot active"></div>
+                <div class="testimonial-dot"></div>
+                <div class="testimonial-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-header">
+                <h2 class="cta-title">Ready to Enhance Your Safety?</h2>
+                <p class="cta-subtitle">
+                    Start protecting what matters most with our advanced tracking and recovery solutions today.
+                </p>
+                <div class="cta-buttons">
+                    <button class="cta-btn-primary">Start Free Trial</button>
+                    <button class="cta-btn-secondary">Schedule Demo</button>
+                </div>
+            </div>
+            <div class="cta-image">
+                <img src="img/IMG_6.PNG" alt="Safety Solutions">
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission">
+        <div class="container">
+            <div class="mission-header">
+                <h2 class="mission-title">Committed to Safety and Innovation</h2>
+                <p class="mission-subtitle">
+                    Safe Guard is dedicated to leveraging advanced technology to protect and reunite families, schools, and communities.
+                </p>
+            </div>
+            
+            <div class="mission-content">
+                <div class="mission-text">
+                    <h3 class="mission-title">Mission</h3>
+                    <h2 class="mission-title">Committed to Safety and Innovation</h2>
+                    <p class="mission-description">
+                        Safe Guard is dedicated to leveraging advanced technology to protect and reunite families, schools, and communities.
+                    </p>
+                    
+                    <div class="mission-values">
+                        <div class="mission-value">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                            <span>Rapid Response</span>
+                        </div>
+                        <div class="mission-value">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                            <span>Technological Excellence</span>
+                        </div>
+                        <div class="mission-value">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                            <span>Global Impact</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mission-actions">
+                        <button class="mission-btn mission-btn-primary">Learn More</button>
+                        <button class="mission-btn mission-btn-secondary">Our Story →</button>
+                    </div>
+                </div>
+                <div class="mission-image">
+                    <img src="img/IMG_7.PNG" alt="Mission Image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section class="faqs">
+        <div class="container">
+            <div class="faqs-header">
+                <h2 class="faqs-title">FAQs</h2>
+                <p class="faqs-subtitle">
+                    Find answers to the most common questions about our safety tracking platform
+                </p>
+            </div>
+           
+            <div class="faq-wrapper">
+                <div class="faq">
+                    <button class="accordion">
+                        How does Safe Guard work?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="pannel">
+                        <p>Our AI-powered platform uses advanced tracking technologies to provide real-time location updates and instant alerts across multiple devices and networks.</p>
+                    </div>
+                </div>
+               
+                <div class="faq">
+                    <button class="accordion">
+                        What are the pricing options?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="pannel">
+                        <p>We offer flexible subscription plans tailored to different needs, with options for individual, family, and enterprise users.</p>
+                    </div>
+                </div>
+               
+                <div class="faq">
+                    <button class="accordion">
+                        Is my data secure?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="pannel">
+                        <p>We implement top-tier encryption and security protocols to protect all user data and ensure complete privacy and confidentiality.</p>
+                    </div>
+                </div>
+               
+                <div class="faq">
+                    <button class="accordion">
+                        How do I get started?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="pannel">
+                        <p>Simply sign up for a free trial, schedule a demo, or contact our sales team to find the perfect solution for your needs.</p>
+                    </div>
+                </div>
+               
+                <div class="faq">
+                    <button class="accordion">
+                        What devices are compatible?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="pannel">
+                        <p>Safe Guard works with smartphones, tablets, wearables, and IoT devices across multiple operating systems and platforms.</p>
+                    </div>
+                </div>
+               
+                <div class="faq">
+                    <button class="accordion">
+                        Do you offer international support?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="pannel">
+                        <p>Yes, our platform supports multiple languages and provides global tracking and emergency response capabilities.</p>
+                    </div>
+                </div>
+               
+                <div class="faq">
+                    <button class="accordion">
+                        How quickly can you respond?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="pannel">
+                        <p>Our system provides instant notifications and can coordinate emergency responses within minutes of detecting a potential issue.</p>
+                    </div>
+                </div>
+               
+                <div class="faq">
+                    <button class="accordion">
+                        Can I cancel anytime?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="pannel">
+                        <p>We offer flexible subscription plans with no long-term commitments and easy cancellation options.</p>
+                    </div>
+                </div>
+               
+                <div class="faq">
+                    <button class="accordion">
+                        What industries do you serve?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="pannel">
+                        <p>We provide solutions for parents, schools, businesses, law enforcement, and other organizations focused on safety and tracking.</p>
+                    </div>
+                </div>
+               
+                <div class="faq">
+                    <button class="accordion">
+                        What makes you different?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="pannel">
+                        <p>Our unique combination of AI technology, comprehensive tracking, and rapid response sets us apart from traditional safety solutions.</p>
+                    </div>
+                </div>
+            </div>
+           
+            <div class="faqs-footer">
+                <h3>Still have questions?</h3>
+                <p>Our support team is ready to help you find the right solution</p>
+                <button class="faqs-contact">Contact</button>
+            </div>
+        </div>
+    </section>
+    <!-- Team Section -->
+    <section class="team">
+        <div class="container">
+            <div class="team-header">
+                <h2 class="team-title">Our team</h2>
+                <p class="team-subtitle">Meet the innovative experts behind Safe Guard's cutting-edge safety technology</p>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="team-image">
+                        <img src="https://placehold.co/300x300/666/fff?text=Kelvin+Ogachi" alt="Kelvin Thompson">
+                    </div>
+                    <div class="team-info">
+                        <div class="team-name">Kelvin Ogachi</div>
+                        <div class="team-role">CEO | Founder</div>
+                        <div class="team-bio">Technology visionary with curiosity in AI and safety solutions.</div>
+                        <div class="team-social">
+                            <div class="social-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.764v2.111h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/>
+                                </svg>
+                            </div>
+                            <div class="social-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.564-2.005.954-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.66 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.219c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A10.01 10.01 0 0024 4.59z"/>
+                                </svg>
+                            </div>
+                            <div class="social-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12.01 2.01c-3.1 0-5.98 1.26-8.11 3.39-2.13 2.13-3.39 5.01-3.39 8.11 0 3.1 1.26 5.98 3.39 8.11 2.13 2.13 5.01 3.39 8.11 3.39 3.1 0 5.98-1.26 8.11-3.39 2.13-2.13 3.39-5.01 3.39-8.11 0-3.1-1.26-5.98-3.39-8.11-2.13-2.13-5.01-3.39-8.11-3.39zm0 14.44c-3.48 0-6.3-2.82-6.3-6.3s2.82-6.3 6.3-6.3 6.3 2.82 6.3 6.3-2.82 6.3-6.3 6.3zm6.15-8.55c-.16-.16-.36-.25-.58-.25-.22 0-.42.09-.58.25-.16.16-.25.36-.25.58 0 .22.09.42.25.58.16.16.36.25.58.25.22 0 .42-.09.58-.25.16-.16.25-.36.25-.58 0-.22-.09-.42-.25-.58zm-5.18 1.83c-.16-.16-.36-.25-.58-.25-.22 0-.42.09-.58.25-.16.16-.25.36-.25.58 0 .22.09.42.25.58.16.16.36.25.58.25.22 0 .42-.09.58-.25.16-.16.25-.36.25-.58 0-.22-.09-.42-.25-.58zm-5.18 1.83c-.16-.16-.36-.25-.58-.25-.22 0-.42.09-.58.25-.16.16-.25.36-.25.58 0 .22.09.42.25.58.16.16.36.25.58.25.22 0 .42-.09.58-.25.16-.16.25-.36.25-.58 0-.22-.09-.42-.25-.58z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="team-image">
+                        <img src="https://placehold.co/300x300/666/fff?text=Oliver+Wanyonyi" alt="Oliver Wanyonyi">
+                    </div>
+                    <div class="team-info">
+                        <div class="team-name">Oliver Wanyonyi</div>
+                        <div class="team-role">CTO</div>
+                        <div class="team-bio">Innovative product strategist with deep understanding of user needs.</div>
+                        <div class="team-social">
+                            <div class="social-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.764v2.111h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/>
+                                </svg>
+                            </div>
+                            <div class="social-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.564-2.005.954-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.66 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.219c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A10.01 10.01 0 0024 4.59z"/>
+                                </svg>
+                            </div>
+                            <div class="social-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12.01 2.01c-3.1 0-5.98 1.26-8.11 3.39-2.13 2.13-3.39 5.01-3.39 8.11 0 3.1 1.26 5.98 3.39 8.11 2.13 2.13 5.01 3.39 8.11 3.39 3.1 0 5.98-1.26 8.11-3.39 2.13-2.13 3.39-5.01 3.39-8.11 0-3.1-1.26-5.98-3.39-8.11-2.13-2.13-5.01-3.39-8.11-3.39zm0 14.44c-3.48 0-6.3-2.82-6.3-6.3s2.82-6.3 6.3-6.3 6.3 2.82 6.3 6.3-2.82 6.3-6.3 6.3zm6.15-8.55c-.16-.16-.36-.25-.58-.25-.22 0-.42.09-.58.25-.16.16-.25.36-.25.58 0 .22.09.42.25.58.16.16.36.25.58.25.22 0 .42-.09.58-.25.16-.16.25-.36.25-.58 0-.22-.09-.42-.25-.58zm-5.18 1.83c-.16-.16-.36-.25-.58-.25-.22 0-.42.09-.58.25-.16.16-.25.36-.25.58 0 .22.09.42.25.58.16.16.36.25.58.25.22 0 .42-.09.58-.25.16-.16.25-.36.25-.58 0-.22-.09-.42-.25-.58zm-5.18 1.83c-.16-.16-.36-.25-.58-.25-.22 0-.42.09-.58.25-.16.16-.25.36-.25.58 0 .22.09.42.25.58.16.16.36.25.58.25.22 0 .42-.09.58-.25.16-.16.25-.36.25-.58 0-.22-.09-.42-.25-.58z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="team-image">
+                        <img src="https://placehold.co/300x300/666/fff?text=Samwel+Waithaka" alt="Samwel Waithaka">
+                    </div>
+                    <div class="team-info">
+                        <div class="team-name">Samwel Waithaka</div>
+                        <div class="team-role">Head of Product</div>
+                        <div class="team-bio">Expert in IoT technology and programming</div>
+                        <div class="team-social">
+                            <div class="social-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.764v2.111h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/>
+                                </svg>
+                            </div>
+                            <div class="social-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.564-2.005.954-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.66 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.219c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A10.01 10.01 0 0024 4.59z"/>
+                                </svg>
+                            </div>
+                            <div class="social-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12.01 2.01c-3.1 0-5.98 1.26-8.11 3.39-2.13 2.13-3.39 5.01-3.39 8.11 0 3.1 1.26 5.98 3.39 8.11 2.13 2.13 5.01 3.39 8.11 3.39 3.1 0 5.98-1.26 8.11-3.39 2.13-2.13 3.39-5.01 3.39-8.11 0-3.1-1.26-5.98-3.39-8.11-2.13-2.13-5.01-3.39-8.11-3.39zm0 14.44c-3.48 0-6.3-2.82-6.3-6.3s2.82-6.3 6.3-6.3 6.3 2.82 6.3 6.3-2.82 6.3-6.3 6.3zm6.15-8.55c-.16-.16-.36-.25-.58-.25-.22 0-.42.09-.58.25-.16.16-.25.36-.25.58 0 .22.09.42.25.58.16.16.36.25.58.25.22 0 .42-.09.58-.25.16-.16.25-.36.25-.58 0-.22-.09-.42-.25-.58zm-5.18 1.83c-.16-.16-.36-.25-.58-.25-.22 0-.42.09-.58.25-.16.16-.25.36-.25.58 0 .22.09.42.25.58.16.16.36.25.58.25.22 0 .42-.09.58-.25.16-.16.25-.36.25-.58 0-.22-.09-.42-.25-.58zm-5.18 1.83c-.16-.16-.36-.25-.58-.25-.22 0-.42.09-.58.25-.16.16-.25.36-.25.58 0 .22.09.42.25.58.16.16.36.25.58.25.22 0 .42-.09.58-.25.16-.16.25-.36.25-.58 0-.22-.09-.42-.25-.58z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- <div class="hiring-section">
+                <h3 class="hiring-title">We're hiring!</h3>
+                <p class="hiring-subtitle">Join our mission to revolutionize safety technology</p>
+                <button class="hiring-btn">Open positions</button>
+            </div> -->
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="container">
+            <div class="contact-header">
+                <h2 class="contact-title">Contact us</h2>
+                <p class="contact-subtitle">We're here to answer your questions and support your safety needs</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        <h3>Email</h3>
+                        <p>Reach out for support<br><a href="mailto:support@safe-guard.com">support@safe-guard.com</a></p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 17.46 17.46 0 0 1-13-13 2 2 0 0 1 1.82-2h3.08a1 1 0 0 1 .948.684l1.498 4.493a1 1 0 0 1-.54 1.06l-1.519.76a11.042 11.042 0 0 0 6.115 6.115l.76-1.519a1 1 0 0 1 1.06-.54l4.493 1.498A1 1 0 0 1 22 16.92z"></path>
+                        </svg>
+                        <h3>Phone</h3>
+                        <p>Call our customer support team<br>+254710434091</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <h3>Office</h3>
+                        <p>Visit our headquarters in the heart of innovation district<br><a href="https://www.google.com/maps/dir//RW9P%2B7C3,+Thika+Rd,+Nairobi/@-1.1821528,36.8543309,12z/data=!3m1!4b1!4m8!4m7!1m0!1m5!1m1!1s0x182f3f78ac09fe1d:0x4ccb672abfe3ea40!2m2!1d36.9367198!2d-1.1821857?entry=ttu&g_ep=EgoyMDI1MDkyMS4wIKXMDSoASAFQAw%3D%3D">Get Directions →</a></p>
+                    </div>
+                </div>
+                
+                <div class="contact-image">
+                    <img src="img/IMG_8.PNG" alt="Contact Us">
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- Newsletter Section -->
+    <!-- <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-header">
+                <h2 class="newsletter-title">Stay Informed<br>With Safe Guard Updates</h2>
+                <p class="newsletter-subtitle">Get the latest safety tips, technology updates, and exclusive insights delivered straight to your inbox</p>
+            </div>
+            
+            <form class="newsletter-form">
+                <input type="email" class="newsletter-input" placeholder="Enter your email" required>
+                <button type="submit" class="newsletter-btn">Sign Up</button>
+            </form>
+            
+            <p class="newsletter-footer">By signing up, you agree to our Terms and Conditions.</p>
+        </div>
+    </section> -->
+
+     <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-header">
+                <div class="newsletter-text">
+                    <p>Join our newsletter</p>
+                    <p>Get the latest safety insights and updates</p>
+                </div>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Enter your email" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+                <p class="newsletter-text">By subscribing you agree to our Privacy Policy</p>
+            </div>
+            
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Solutions</a></li>
+                        <li><a href="#">Demo</a></li>
+                        <li><a href="#">Resources</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Status</a></li>
+                        <li><a href="#">Community</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <a href="#" class="logo-2">SafeGuard</a>
+                <p class="copyright" id="copyright">© <span id="year">2023</span> SafeGuard. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+<script src="index.js"></script>
+</body>
+</html>
+```
